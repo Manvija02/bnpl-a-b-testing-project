@@ -36,10 +36,8 @@ The loss-framed repayment reminder increases on-time repayment rates.
 
 ## Experiment Design
 
-| Group | Experience |
-|--------|------------|
-| A (Control) | Standard reminder: "Payment due in 3 days" |
-| B (Treatment) | Loss-framed reminder: "Avoid $25 late fee — pay now" |
+A (Control): Standard reminder: "Payment due in 3 days." 
+B (Treatment): Loss-framed reminder: "Avoid $25 late fee — pay now." 
 
 Users are randomly assigned to ensure causal validity.
 
